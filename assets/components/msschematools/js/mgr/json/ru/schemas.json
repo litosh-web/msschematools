@@ -1,0 +1,239 @@
+{
+  "product": [
+    {
+      "id": "name",
+      "description": "name_desc",
+      "auto": 1
+    },
+    {
+      "id": "category",
+      "description": "category_desc",
+      "auto": 1
+    },
+    {
+      "id": "description",
+      "description": "description_desc",
+      "auto": 1
+    },
+    {
+      "id": "image",
+      "description": "image_desc",
+      "auto": 1
+    },
+    {
+      "id": "itemCondition",
+      "description": "itemCondition_desc",
+      "auto": 3
+    },
+    {
+      "id": "offers",
+      "description": "offers_desc",
+      "auto": 2,
+      "items": [
+        {
+          "xtype": "textfield",
+          "name": "priceCurrency",
+          "fieldLabel": "Валюта",
+          "anchor": "100%"
+        }
+      ]
+    },
+    {
+      "id": "sku",
+      "description": "sku_desc",
+      "auto": 1
+    },
+    {
+      "id": "width",
+      "description": "width_desc",
+      "auto": 1
+    },
+    {
+      "id": "weight",
+      "description": "weight_desc",
+      "auto": 1
+    },
+    {
+      "id": "size",
+      "description": "size_desc",
+      "auto": 1
+    },
+    {
+      "id": "color",
+      "description": "color_desc",
+      "auto": 1
+    },
+    {
+      "id": "brand",
+      "description": "brand_desc",
+      "auto": 3
+    },
+    {
+      "id": "manufacturer",
+      "description": "manufacturer_desc",
+      "auto": 1
+    },
+    {
+      "id": "material",
+      "description": "material_desc",
+      "auto": 3
+    },
+    {
+      "id": "aggregateRating",
+      "description": "aggregateRating_desc",
+      "auto": 3,
+      "items": [
+        {
+          "xtype": "checkbox",
+          "name": "easycomm",
+          "fieldLabel": "Подключить easyComm",
+          "anchor": "100%"
+        }
+      ]
+    },
+    {
+      "id": "review",
+      "description": "review_desc",
+      "auto": 3,
+      "items": [
+        {
+          "xtype": "checkbox",
+          "name": "easycomm",
+          "fieldLabel": "Подключить easyComm",
+          "anchor": "100%"
+        }
+      ]
+    }
+  ],
+  "organization": [
+    {
+      "id": "name",
+      "description": "name_desc",
+      "auto": 1,
+      "items": [
+        {
+          "xtype": "textfield",
+          "name": "name",
+          "fieldLabel": "Название",
+          "anchor": "100%"
+        }
+      ]
+    },
+    {
+      "id": "address",
+      "description": "address_desc",
+      "auto": 1,
+      "items": [
+        {
+          "xtype": "textfield",
+          "name": "addressLocality",
+          "fieldLabel": "Страна, город",
+          "anchor": "100%"
+        },
+        {
+          "xtype": "textfield",
+          "name": "postalCode",
+          "fieldLabel": "Почтовый код",
+          "anchor": "100%"
+        },
+        {
+          "xtype": "textfield",
+          "name": "streetAddress",
+          "fieldLabel": "Адрес улицы",
+          "anchor": "100%"
+        }
+      ]
+    },
+    {
+      "id": "email",
+      "description": "email_desc",
+      "auto": 1,
+      "items": [
+        {
+          "xtype": "textfield",
+          "name": "email",
+          "fieldLabel": "Email",
+          "anchor": "100%"
+        }
+      ]
+    },
+    {
+      "id": "faxNumber",
+      "description": "faxNumber_desc",
+      "auto": 1,
+      "items": [
+        {
+          "xtype": "textfield",
+          "name": "faxNumber",
+          "fieldLabel": "Факс",
+          "anchor": "100%"
+        }
+      ]
+    },
+    {
+      "id": "telephone",
+      "description": "telephone_desc",
+      "auto": 1,
+      "items": [
+        {
+          "xtype": "textfield",
+          "name": "telephone",
+          "fieldLabel": "Телефон",
+          "anchor": "100%"
+        }
+      ]
+    },
+    {
+      "id": "image",
+      "description": "image_desc",
+      "auto": 1,
+      "items": [
+        {
+          "xtype": "modx-combo-browser",
+          "name": "image",
+          "fieldLabel": "Изображение",
+          "anchor": "100%"
+        }
+      ]
+    }
+  ],
+  "breadcrumblist": [
+  ],
+  "article": [
+    {
+      "id": "headline",
+      "description": "headline_desc",
+      "auto": 1
+    },
+    {
+      "id": "alternativeHeadline",
+      "description": "alternativeHeadline_desc",
+      "auto": 1
+    },
+    {
+      "id": "description",
+      "description": "description_desc",
+      "auto": 1
+    },
+    {
+      "id": "image",
+      "description": "image_desc",
+      "auto": 3
+    },
+    {
+      "id": "author",
+      "description": "author_desc",
+      "auto": 3
+    },
+    {
+      "id": "datePublished",
+      "description": "datePublished_desc",
+      "auto": 1
+    },
+    {
+      "id": "dateCreated",
+      "description": "dateCreated_desc",
+      "auto": 1
+    }
+  ]
+}

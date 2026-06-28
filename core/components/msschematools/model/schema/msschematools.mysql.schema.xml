@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<model package="msschematools" baseClass="xPDOObject" platform="mysql" defaultEngine="InnoDB"
+       phpdoc-package="msschematools"
+       version="1.1">
+
+    <object class="MsstConfs" table="msst_confs" extends="xPDOSimpleObject">
+        <field key="name" dbtype="text" phptype="string" null="false"/>
+        <field key="schema" dbtype="text" phptype="string" null="false" default="organization"/>
+        <field key="desc" dbtype="text" phptype="string" null="true"/>
+    </object>
+
+    <object class="MsstItems" table="msst_items" extends="xPDOSimpleObject">
+        <field key="type" dbtype="text" phptype="string" null="false"/>
+        <field key="json" dbtype="text" phptype="string" null="false"/>
+        <field key="schema" dbtype="text" phptype="string" null="false"/>
+        <field key="parent" dbtype="int" phptype="integer" null="false"/>
+    </object>
+
+</model>
